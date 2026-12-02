@@ -1,0 +1,44 @@
+{
+  "dataset": "FashionMNIST",
+  "classes": 10,
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "peak_vram_bytes": 80685568,
+  "N": 10000,
+  "train_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505,
+    606,
+    707,
+    808,
+    909,
+    1010
+  ],
+  "sample_seeds": [
+    123,
+    456,
+    789
+  ],
+  "epochs": 10,
+  "taus": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+  ],
+  "families": [
+    "Normal",
+    "Uniforme",
+    "Laplace",
+    "Student"
+  ],
+  "total_images": 7200000
+}
