@@ -4,7 +4,7 @@
 **Instituição:** Universidade Federal de Minas Gerais (UFMG)  
 **Curso:** Especialização em Ciência de Dados  
 **Disciplina:** Modelos Generativos para Imagens — 2026
-**Professor:** Erickson R. Nascimento
+**Professor:** Erickson R. Nascimento  
 **Monitor:** João Pedro Moreira Ferreira
 
 ## 1. Contextualização e objetivo
