@@ -47,7 +47,8 @@ Na geração, utiliza-se a média condicional produzida pelo decoder, sem sortei
 
 A geração convencional utiliza $z \sim N(0,I)$. Neste trabalho, utiliza-se:
 
-$$z = \tau\varepsilon_F,\qquad E[\varepsilon_F]=0,\qquad \operatorname{Var}(\varepsilon_F)=1.$$
+$$z = \tau\varepsilon_F,\qquad E[\varepsilon_F]=0,\qquad \mathrm{Var}(\varepsilon_F)=1.$$
+
 
 As componentes são independentes e a covariância de $z$ é $\tau^2 I$.
 
