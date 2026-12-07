@@ -15,22 +15,17 @@ A fundamentação é o artigo *Auto-Encoding Variational Bayes*, de Kingma e Wel
 
 Os objetivos específicos são avaliar os efeitos da família de distribuição, da variância latente e da interação entre esses fatores; comparar os resultados em três bases de imagens; e contextualizar os resultados por meio de uma implementação pública do VAE em PyTorch.
 
-## 2. Evolução metodológica
+## 2. Desenvolvimento metodológico
 
-O desenvolvimento ocorreu de forma incremental. As versões preliminares documentam as decisões que levaram ao protocolo definitivo.
+A partir da fundamentação teórica apresentada por Kingma e Welling (2014), foi desenvolvida uma implementação independente do Autoencoder Variacional (VAE), destinada à investigação dos efeitos da amostragem latente sobre o desempenho generativo.
 
-| Etapa | Notebook | Evolução |
-|---|---|---|
-| Inicial | `VAE_amostragem_estatistica.ipynb` | Intervenção na variância latente a partir do exemplo público do PyTorch, mantendo pesos fixos. |
-| V4 | `VAE_V4_amostragem.ipynb` | Três treinamentos independentes, três sementes de geração, três temperaturas e avaliação quantitativa com classificador. |
-| V5 | `VAE_V5_artigo_original.ipynb` | Implementação independente fundamentada no artigo original; avaliação com 64 características e análise descritiva pareada. |
-| V6 | `VAE_V6.ipynb` | Inclusão de quatro famílias de distribuições em um planejamento fatorial 4 × 3, com três modelos independentes. |
-| V7 | `VAE_MNIST.ipynb` | Ampliação para seis variâncias e dez modelos independentes; testes de permutação, intervalos de confiança e correção de Holm. |
-| Final | `VAE_fashion.ipynb`, `VAE_emnist.ipynb` | Extensão do protocolo V7 a outras bases, comparação pública e consolidação dos resultados. |
+O planejamento experimental foi aprimorado progressivamente, incorporando diferentes famílias de distribuições de probabilidade, seis níveis de variância, treinamentos independentes e procedimentos de inferência estatística.
 
-O notebook `VAE_MNIST.ipynb` corresponde à versão V7 executada (originalmente denominada `VAE_MINIST.ipynb`). O nome `resultados_v7.zip` foi preservado para manter a compatibilidade com os notebooks posteriores.
+A metodologia definitiva foi aplicada às bases MNIST, Fashion-MNIST e EMNIST Balanced.
 
-Os experimentos definitivos não reutilizam pesos nem resultados das versões preliminares. Não é necessário executar as versões anteriores para reproduzir os resultados finais.
+As etapas exploratórias estão disponíveis na pasta versoes_preliminares, para fins de transparência e documentação do desenvolvimento.
+
+Os experimentos definitivos são independentes das versões preliminares, não sendo necessária a execução destas para a reprodução dos resultados finais.
 
 ## 3. Fundamentação e implementação
 
