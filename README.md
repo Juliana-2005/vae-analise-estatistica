@@ -165,13 +165,7 @@ Se os ZIPs originais já estiverem disponíveis, é possível utilizá-los nas e
 O relatório acadêmico detalha a fundamentação, a metodologia, os resultados e as limitações do estudo.
 
 - [Relatório final](documentacao/Relatorio_VAE_Definitivo.pdf)
-- [Slides da apresentação](documentacao/Apresentacao_VAE.pdf)
-
-### Vídeo de apresentação
-
-O vídeo apresenta a fundamentação teórica, a metodologia experimental, os principais resultados e as conclusões do estudo.
-
-<!-- Substituir pelo endereço definitivo do vídeo: [Assista à apresentação](URL_DO_VIDEO) -->
+- Vídeo de Apresentação
 
 ## 13. Limitações e conclusão
 
