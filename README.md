@@ -3,7 +3,7 @@
 **Autora:** Juliana Mendes Alves Pereira  
 **Instituição:** Universidade Federal de Minas Gerais (UFMG)  
 **Curso:** Especialização em Ciência de Dados  
-**Disciplina:** Modelos Generativos para Imagens — 2026
+**Disciplina:** Modelos Generativos para Imagens — 2026  
 **Professor:** Erickson R. Nascimento  
 **Monitor:** João Pedro Moreira Ferreira
 
